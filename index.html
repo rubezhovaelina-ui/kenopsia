@@ -1,0 +1,23 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>КЕНОПСИЯ</title>
+<meta name="description" content="Интерактивный лонгрид о заброшенных зданиях: шаг за шагом внутрь.">
+<meta property="og:title" content="КЕНОПСИЯ"><meta property="og:description" content="Лучше смотреть в наушниках. Войдите в здание.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16'/%3E%3Crect x='4' y='4' width='8' height='8' fill='%236fdc8c'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/styles/main.css"></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/></filter></svg>
+<main id="stage" aria-live="polite">
+<div id="world"><img id="a" class="bg in" alt=""><img id="b" class="bg" alt=""><div id="sun" style="display:none"></div></div>
+<div id="fl"></div><canvas id="gr"></canvas><div class="scan"></div><div class="vig"></div><div id="trk"></div>
+<div id="hud"><i class="c c1"></i><i class="c c2"></i><i class="c c3"></i><i class="c c4"></i>
+<div class="hl">CAMERA1<br>PLAY ▶<br><span id="tc">00:02:20</span></div>
+<div class="hr"><span id="rec">● REC</span><br><button id="mute" aria-label="Включить или выключить звук">ЗВУК</button></div>
+<div class="hb"><span class="bat"></span><span id="dt">11:20<br>14.09.1986 SAT</span></div></div>
+<div id="box"><span id="plate" hidden></span><p id="txt"></p><i id="nx">▼</i></div><nav id="nav" aria-label="Части лонгрида"></nav></main>
+<div id="end" hidden><h2>СИГНАЛ ПОТЕРЯН</h2><p>■ REC</p><button id="again">ПРОЙТИ ЗАНОВО</button></div>
+<section id="start"><h1>КЕНОПСИЯ</h1><p>Лучше смотреть в наушниках</p>
+<p class="sm">В истории есть вспышки света и мерцание. Если вы чувствительны к ним, включите снижение эффектов.</p>
+<label><input type="checkbox" id="rm"> Снизить тряску и мерцание</label><label><input type="checkbox" id="sk"> Пропустить анимацию текста</label>
+<button id="go" disabled>ВОЙТИ</button><p id="ld" class="sm">ЗАГРУЗКА 0%</p></section>
+<script src="src/app.js" defer></script></body></html>
